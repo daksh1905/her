@@ -18,7 +18,7 @@ export const STORY_CONFIG = {
   photos: [
     {
       id: 'photo1',
-      src: './photos/photo1.jpg',
+      src: './photos/photo1.jpeg',
       title: 'The Day Everything Changed',
       subtitle: 'My favorite hello',
       palette: ['#ff7eb3', '#7f53ac', '#2b1055'],
