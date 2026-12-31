@@ -1,0 +1,32 @@
+# Dependencies (Render runs `npm install` automatically)
+node_modules/
+
+# Build output (Render runs `npm run build` and serves `dist/`)
+dist/
+dist-ssr/
+
+# Local environment files
+.env
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Optional cache folders
+.vite/
+.cache/
+
